@@ -4,3 +4,4 @@
   entry: cargo fmt
   language_version: 1.95.0
   types: [rust]
+  pass_filenames: false
